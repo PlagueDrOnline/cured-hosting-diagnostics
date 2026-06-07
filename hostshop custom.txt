@@ -1,0 +1,254 @@
+/* ============================================
+   HOSTSHOP - PLAGUE DOCTOR THEME
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@400;700;900&display=swap');
+
+/* --- Global Background --- */
+body {
+    background-color: #0a0a0a !important;
+    background-image: 
+        radial-gradient(ellipse at top, rgba(107, 24, 24, 0.2) 0%, transparent 60%),
+        radial-gradient(ellipse at bottom, rgba(212, 160, 23, 0.08) 0%, transparent 60%) !important;
+    font-family: 'Cinzel', 'Georgia', serif !important;
+    color: #e8d5a8 !important;
+}
+
+/* --- Headings --- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel Decorative', serif !important;
+    color: #d4a017 !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase !important;
+    text-shadow: 0 0 15px rgba(212, 160, 23, 0.3) !important;
+}
+
+/* --- Navigation Bar --- */
+.navbar, header, .header {
+    background: linear-gradient(180deg, #1a0d0d, #0a0a0a) !important;
+    border-bottom: 2px solid #6b1818 !important;
+    box-shadow: 0 4px 20px rgba(107, 24, 24, 0.3) !important;
+}
+
+.navbar a, header a {
+    color: #d4a017 !important;
+    font-family: 'Cinzel', serif !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    font-size: 13px !important;
+}
+
+.navbar a:hover, header a:hover {
+    color: #f0c040 !important;
+    text-shadow: 0 0 10px rgba(240, 192, 64, 0.5) !important;
+}
+
+/* --- Product/Package Cards --- */
+.product-card, .package-card, .pricing-card, .card {
+    background: linear-gradient(180deg, #141414, #1a0e0e) !important;
+    border: 1px solid #3d2418 !important;
+    border-top: 3px solid #6b1818 !important;
+    border-radius: 3px !important;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        0 0 40px rgba(107, 24, 24, 0.15) !important;
+    transition: all 0.3s ease !important;
+}
+
+.product-card:hover, .package-card:hover, .pricing-card:hover, .card:hover {
+    transform: translateY(-5px) !important;
+    border-color: #d4a017 !important;
+    box-shadow: 
+        0 15px 40px rgba(0, 0, 0, 0.6),
+        0 0 60px rgba(212, 160, 23, 0.2) !important;
+}
+
+/* --- Featured/Popular Package --- */
+.featured, .popular, .recommended {
+    border: 2px solid #d4a017 !important;
+    border-top: 4px solid #d4a017 !important;
+    transform: scale(1.05) !important;
+}
+
+/* --- Pricing Display --- */
+.price, .pricing, .amount {
+    font-family: 'Cinzel Decorative', serif !important;
+    color: #d4a017 !important;
+    font-size: 42px !important;
+    font-weight: 700 !important;
+    text-shadow: 0 0 15px rgba(212, 160, 23, 0.4) !important;
+}
+
+.price-period, .billing-cycle {
+    color: #8b6914 !important;
+    letter-spacing: 2px !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+}
+
+/* --- Buttons --- */
+.btn, button, .button, input[type="submit"] {
+    background: linear-gradient(180deg, #8b2020, #6b1818) !important;
+    color: #f0c040 !important;
+    border: 1px solid #d4a017 !important;
+    font-family: 'Cinzel', serif !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+    padding: 14px 30px !important;
+    border-radius: 2px !important;
+    transition: all 0.3s ease !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5) !important;
+    box-shadow: 
+        0 4px 15px rgba(107, 24, 24, 0.4),
+        inset 0 1px 0 rgba(212, 160, 23, 0.2) !important;
+}
+
+.btn:hover, button:hover, .button:hover {
+    background: linear-gradient(180deg, #a82828, #8b2020) !important;
+    color: #ffd860 !important;
+    border-color: #f0c040 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 
+        0 6px 25px rgba(107, 24, 24, 0.6),
+        0 0 30px rgba(212, 160, 23, 0.3) !important;
+}
+
+/* --- Form Inputs --- */
+input[type="text"], input[type="email"], input[type="password"], 
+input[type="number"], select, textarea {
+    background-color: #0d0707 !important;
+    border: 1px solid #3d2418 !important;
+    color: #e8d5a8 !important;
+    font-family: 'Cinzel', serif !important;
+    padding: 12px 15px !important;
+    border-radius: 2px !important;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5) !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #d4a017 !important;
+    outline: none !important;
+    box-shadow: 
+        0 0 15px rgba(212, 160, 23, 0.3),
+        inset 0 2px 4px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* --- Labels --- */
+label {
+    color: #a8841a !important;
+    font-family: 'Cinzel', serif !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+}
+
+/* --- Tables --- */
+table {
+    background-color: #111111 !important;
+    border: 1px solid #3d2418 !important;
+}
+
+th {
+    background: linear-gradient(180deg, #1a0d0d, #0a0a0a) !important;
+    color: #d4a017 !important;
+    font-family: 'Cinzel', serif !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    border-bottom: 2px solid #6b1818 !important;
+    padding: 15px !important;
+}
+
+td {
+    color: #e8d5a8 !important;
+    border-bottom: 1px solid #3d2418 !important;
+    padding: 12px 15px !important;
+}
+
+tr:hover {
+    background-color: rgba(107, 24, 24, 0.1) !important;
+}
+
+/* --- Cart / Checkout --- */
+.cart, .checkout, .order-summary {
+    background: linear-gradient(180deg, #141414, #1a0e0e) !important;
+    border: 1px solid #3d2418 !important;
+    border-left: 3px solid #d4a017 !important;
+    padding: 25px !important;
+}
+
+/* --- Alerts --- */
+.alert-success {
+    background: rgba(74, 92, 26, 0.2) !important;
+    border-left: 4px solid #d4a017 !important;
+    color: #d4e040 !important;
+}
+
+.alert-danger, .alert-error {
+    background: rgba(139, 32, 32, 0.2) !important;
+    border-left: 4px solid #8b2020 !important;
+    color: #f0c040 !important;
+}
+
+.alert-info {
+    background: rgba(107, 24, 24, 0.15) !important;
+    border-left: 4px solid #d4a017 !important;
+    color: #e8d5a8 !important;
+}
+
+/* --- Footer --- */
+footer, .footer {
+    background: linear-gradient(180deg, #1a0d0d, #0a0a0a) !important;
+    border-top: 2px solid #6b1818 !important;
+    color: #8b6914 !important;
+    padding: 40px 20px !important;
+}
+
+footer a {
+    color: #d4a017 !important;
+}
+
+/* --- Links --- */
+a {
+    color: #d4a017 !important;
+    transition: all 0.3s !important;
+}
+
+a:hover {
+    color: #f0c040 !important;
+    text-shadow: 0 0 8px rgba(240, 192, 64, 0.4) !important;
+}
+
+/* --- Scrollbar --- */
+::-webkit-scrollbar {
+    width: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6b1818, #4a0f0f) !important;
+    border: 1px solid #d4a017 !important;
+}
+
+/* --- Selection --- */
+::selection {
+    background-color: #6b1818 !important;
+    color: #f0c040 !important;
+}
+
+/* --- Feature Lists --- */
+ul.features li, .feature-list li {
+    color: #e8d5a8 !important;
+    padding: 8px 0 !important;
+    border-bottom: 1px solid rgba(61, 36, 24, 0.5) !important;
+}
+
+ul.features li:before, .feature-list li:before {
+    content: '✦ ' !important;
+    color: #d4a017 !important;
+    margin-right: 8px !important;
+}

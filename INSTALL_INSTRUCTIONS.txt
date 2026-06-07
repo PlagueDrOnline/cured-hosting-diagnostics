@@ -1,0 +1,97 @@
+Plugin Install and Deployment Instructions
+
+What this plugin does (plain English):
+- Provides system health checks and crash protection for your WordPress site.
+- Includes branding and referral links pointing back to https://curedhosting.com for promotion.
+- Optimizes images automatically, including compression, WebP generation, resizing, and watermarking.
+- Sends video uploads to a remote encoding service so your videos are optimized without you doing extra work.
+- Adds SEO improvements like better social preview metadata and structured data for search engines.
+- Lets you create galleries from remote image and video URLs with a shortcode.
+- Lets you manage banner ads and affiliate links from the WordPress dashboard.
+- Includes premium tools for proxy crawling, a code assistant, and advanced site safety.
+
+1. Copy the plugin folder into WordPress:
+   - Place the entire directory at:
+     wp-content/plugins/cured-hosting-diagnostics
+   - The folder should contain:
+     - cured-hosting-diagnostics.php
+     - plaguedr-core.php
+     - class-diagnostics.php
+     - class-seo.php
+     - class-seo-admin.php
+     - class-media-pipeline.php
+     - class-copilot.php
+     - class-gallery-maker.php
+     - class-banner-affiliate.php
+     - pixel-pure/pixel-pure.php
+     - proxy-crawler/proxy-crawler-core.php
+     - proxy-crawler/proxy-crawler-admin.php
+     - class-airbag.php
+     - beak-armor.php
+     - leech-drain-cache.php
+     - login-sentinel/login-sentinel.php
+     - code-assistant/code-assistant.php
+     - miasma-shield/miasma-shield.php
+
+2. Activate the plugin:
+   - Log in to WordPress admin.
+   - Go to Plugins > Installed Plugins.
+   - Activate "Cured Hosting Diagnostics".
+
+3. Set the premium license:
+   - Go to Settings > PlagueDr License.
+   - Enter the premium token.
+   - Save to unlock premium features.
+
+4. Configure premium modules:
+   - Media Pipeline: Settings > Media Pipeline
+     - Enter Zencoder API token
+   - SEO enhancements: Settings > Media Pipeline
+     - Default OG image, organization name, Twitter handle
+     - Enable advanced schema
+   - Promotion panel: Settings > CuredHosting License
+     - Enter promo headline, description, button text, and referral URL
+     - Use the preview button to verify the promotion link
+   - Image optimization: Settings > PlagueDr License
+     - Set compression quality
+     - Set max resize width/height
+     - Configure watermark text or image and opacity
+   - Gallery maker: Settings > Gallery Maker
+     - Create remote galleries and save slug
+     - Use shortcode [plaguedr_gallery slug="your-gallery-slug"]
+   - Banner manager: Settings > Banner Manager
+     - Define banners and affiliate programs
+     - Use shortcodes [plaguedr_banner slug="banner-slug"] or [plaguedr_affiliate slug="partner-slug" text="Shop now"]
+
+5. Promotion setup:
+   - Go to Settings > CuredHosting License
+   - Customize your promotional headline and message
+   - Set the button text and referral URL to push visitors to curedhosting.com
+   - Save and reopen the page to confirm your promotion copy appears correctly
+
+6. Confirm module files are in the right place:
+   - Plugin root: cured-hosting-diagnostics.php
+   - Root module files: plaguedr-core.php, class-diagnostics.php, class-seo.php, class-seo-admin.php, class-media-pipeline.php, class-copilot.php, class-gallery-maker.php, class-banner-affiliate.php, class-airbag.php, beak-armor.php, leech-drain-cache.php
+   - Subfolders:
+     - pixel-pure/pixel-pure.php
+     - proxy-crawler/proxy-crawler-core.php
+     - proxy-crawler/proxy-crawler-admin.php
+     - login-sentinel/login-sentinel.php
+     - code-assistant/code-assistant.php
+     - miasma-shield/miasma-shield.php
+
+6. Optional troubleshooting:
+   - If WordPress fails to activate, confirm plugin root file exists and all required files are present.
+   - Check file permissions for the plugin folder.
+   - If premium functions do not appear, verify the license token and that premium is active.
+
+7. Recommended workflow:
+   - Activate the plugin first.
+   - Enter the license token.
+   - Configure settings one premium module at a time.
+   - Test uploads, galleries, and banners after configuration.
+
+Note:
+- This suite is designed to be self-contained in one plugin folder.
+- Keep the folder structure intact when copying into WordPress.
+- For managed MU-hosting deployments, see `MU_DEPLOYMENT.md` for the strongest protection setup.

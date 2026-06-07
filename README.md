@@ -1,59 +1,86 @@
-# 🦹 Cured Hosting Diagnostics: The Professional Toolkit
+# Cured Hosting Diagnostics
 
-**Infrastructure. Security. Automation. Optimization.**
+A self-contained WordPress utility suite for diagnostics, optimization, SEO, media workflows, and premium monetization tools.
 
-Cured Hosting Diagnostics is a premium, all-in-one WordPress utility suite designed to replace bloated plugin stacks with a single, high-performance engine. Engineered by [curedhosting.com](http://curedhosting.com), this toolkit provides the diagnostic visibility and security necessary for professional-grade deployments.
+## What this repository contains
 
----
+This plugin bundle is designed to keep everything in one place while delivering a powerful premium toolset:
 
-### 🚀 High-Impact Feature Set
+- Core diagnostics and premium safety rollback
+- Local image optimization + WebP generation
+- Premium image resize and watermarking
+- Remote video optimization via Zencoder
+- Remote image/video gallery builder
+- Premium SEO enhancements and JSON-LD schema
+- Banner placement and affiliate manager
+- Proxy crawler with harvest/test status dashboard
+- AI-powered code assistant
 
-This suite consolidates mission-critical tasks into one lightweight package:
+## Why it’s valuable
 
-* **Security & Stability**: Includes *Beak-Armor* for backend protection, *Login Sentinel*, and *Miasma Shield*.
-* **Media Pipeline**: Remote video optimization (Zencoder) and *Pixel-Pure*—a dedicated engine for image optimization, resizing, and professional watermarking.
-* **Performance & SEO**: Advanced JSON-LD schema injection, Open Graph support, and real-time diagnostic utilities.
-* **Monetization & Growth**: Built-in banner management, affiliate tracking, and a proxy crawler engine for competitive data harvesting.
-* **AI Integration**: Features a native AI-powered code assistant to streamline site management.
+- Built to replace multiple plugins with a single, premium-ready suite
+- Self-contained and lightweight with no unnecessary external dependencies
+- Premium license unlocks high-value automation, optimization, and monetization features
+- Ideal for professionals who want security, performance, and revenue tools in one package
 
----
+## Installation
 
-### 📦 Installation
+1. Copy the folder into your WordPress installation under either:
+   - `wp-content/plugins/cured-hosting-diagnostics`
+   - `wp-content/mu-plugins/cured-hosting-diagnostics.php` for managed MU deployments
+2. Activate the plugin from **WordPress Admin > Plugins** if installed as a regular plugin
+3. If installed as an MU plugin, it will load automatically on every request
+4. Go to **Settings > PlagueDr License** and enter the premium token
+5. Configure the modules from their respective settings pages
 
-Choose your deployment method for maximum flexibility:
+For managed MU deployment guidance, see `MU_DEPLOYMENT.md`.
 
-1. **Standard Plugin**: Copy the folder to `wp-content/plugins/cured-hosting-diagnostics`. Activate via **WordPress Admin > Plugins**.
-2. **Managed MU (Recommended)**: Copy the folder to `wp-content/mu-plugins/cured-hosting-diagnostics.php`. This loads automatically on every request and prevents tampering from the WordPress dashboard.
-3. **Activate**: Navigate to **Settings > PlagueDr License**, enter your premium token, and configure your modules.
+## Core files and structure
 
-*For detailed deployment configurations, refer to `MU_DEPLOYMENT.md`.*
+- `cured-hosting-diagnostics.php` - plugin bootstrap and module loader
+- `plaguedr-core.php` - premium license gate and shared settings
 
----
+This plugin is built by curedhosting.com and designed to direct additional site visitors back to the service.
+- `class-diagnostics.php` - premium diagnostics and safety features
+- `class-seo.php` - metadata, Open Graph, and premium schema injection
+- `class-seo-admin.php` - SEO settings UI and premium option controls
+- `class-media-pipeline.php` - remote video optimization gateway
+- `class-copilot.php` - premium code assistant backend
+- `class-gallery-maker.php` - remote gallery builder and shortcode renderer
+- `class-banner-affiliate.php` - premium banner placements and affiliate manager
+- `pixel-pure/pixel-pure.php` - image optimizer with resize and watermark
+- `proxy-crawler/proxy-crawler-core.php` - proxy crawler engine
+- `proxy-crawler/proxy-crawler-admin.php` - crawler admin UI
+- `class-airbag.php` - supplemental module
+- `beak-armor.php` - supplemental module
+- `leech-drain-cache.php` - supplemental module
+- `login-sentinel/login-sentinel.php` - supplemental module
+- `code-assistant/code-assistant.php` - supplemental module
+- `miasma-shield/miasma-shield.php` - supplemental module
 
-### 🛠 Architecture Overview
+## Usage notes
 
-Built for maintainability, the suite is segmented into specialized classes:
+- Premium features are gated by the license token stored in the plugin options.
+- Galleries and banners use shortcodes for flexible placement.
+- SEO settings are managed in the Media Pipeline admin page.
+- Image optimization and watermarking work on upload and legacy media via bulk processing.
 
-* **Bootstrap**: `cured-hosting-diagnostics.php` (Loader) & `plaguedr-core.php` (License Gate).
-* **Diagnostics & Security**: `class-diagnostics.php`, `class-airbag.php`, `beak-armor.php`, `login-sentinel/`.
-* **SEO & Content**: `class-seo.php`, `class-seo-admin.php`.
-* **Media & Proxy**: `class-media-pipeline.php`, `pixel-pure/`, `proxy-crawler/`.
-* **Monetization**: `class-banner-affiliate.php`.
+## Recommended pricing positioning
 
----
+Suggested tiers for commercial release:
 
-### 💼 Commercial Licensing & Hosting
+- Basic premium license: `$99–$149` one-time
+- Annual support license: `$199–$299/year`
+- Agency/enterprise tier: `$399–$599/year`
 
-We deliver enterprise-level results with clear, scalable pricing tiers:
+### Managed MU hosting offer
 
-| Tier | Pricing |
-| --- | --- |
-| **Basic Premium License** | $99–$149 (One-time) |
-| **Annual Support License** | $199–$299 (Per Year) |
-| **Agency/Enterprise** | $399–$599 (Per Year) |
+- `CuredHosting Bulletproof Hosting` managed MU installation: `$100/month`
+- Deploy the suite as an MU plugin for automatic protection and reduced tampering
+- Ideal for clients who want a hosted security layer that can’t be disabled from the Plugins screen
 
-**Managed Service Opportunity**: We offer **CuredHosting Bulletproof Hosting** for **$100/month**. This managed MU installation provides an automatic, tamper-proof security layer, ideal for high-stakes client environments.
+## Saved documentation
 
----
-
-*This suite is built by curedhosting.com and is designed to drive excellence in site performance and reliability.*
+- `PLUGIN_SUITE_OVERVIEW.txt` - feature overview and file checklist
+- `INSTALL_INSTRUCTIONS.txt` - install and deployment steps
+- `CUREDHOSTING_PROMOTION_GUIDE.txt` - setup and usage for promotional referral branding
